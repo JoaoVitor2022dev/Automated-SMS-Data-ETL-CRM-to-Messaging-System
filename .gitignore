@@ -1,0 +1,7 @@
+# Ignorar a pasta da virtual environment
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Ignorar arquivos de banco de dados ou CSVs grandes (opcional)
+Database/*.csv
