@@ -5,3 +5,4 @@ pyvenv.cfg
 
 # Ignorar arquivos de banco de dados ou CSVs grandes (opcional)
 Database/*.csv
+Database/*.xlsx
